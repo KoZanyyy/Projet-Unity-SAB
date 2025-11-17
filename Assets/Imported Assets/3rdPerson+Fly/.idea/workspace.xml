@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="58a8f45e-5622-4b0f-87b8-fbd5dda8ceae" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Animators/CharacterController.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Animators/CharacterController.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/char_shadow.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/char_shadow.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/env_DarkTile.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/env_DarkTile.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/env_Fence.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/env_Fence.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/env_Gold.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/env_Gold.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/env_GoldTile.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/env_GoldTile.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/env_InnerRing.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/env_InnerRing.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/env_RedTile.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/env_RedTile.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Prefabs/shadow.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Prefabs/shadow.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Readme.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Readme.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Scripts/LevelScripts/ThirdPersonOrbitCamBasic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Scripts/LevelScripts/ThirdPersonOrbitCamBasic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Scripts/PlayerScripts/BasicBehaviour.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Scripts/PlayerScripts/BasicBehaviour.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall01/Materials/wall01_Ambient_Occlusion.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall01/Materials/wall01_Ambient_Occlusion.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall01/wall01.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall01/wall01.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall01/wall01b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall01/wall01b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall02/wall02.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall02/wall02.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall02/wall02b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall02/wall02b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall03/wall03.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall03/wall03.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall03/wall03b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall03/wall03b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall04/Materials/wall04_Diffuse.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall04/Materials/wall04_Diffuse.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall04/wall04.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall04/wall04.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall04/wall04b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall04/wall04b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall05/Materials/wall05_Diffuse.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall05/Materials/wall05_Diffuse.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall05/wall05.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall05/wall05.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall05/wall05b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall05/wall05b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall06/wall06.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall06/wall06.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall06/wall06b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall06/wall06b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall07/wall07.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall07/wall07.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall07/wall07b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall07/wall07b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall08/wall08.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall08/wall08.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall08/wall08b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall08/wall08b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall09/wall09.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall09/wall09.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall09/wall09b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall09/wall09b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall10/wall10.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall10/wall10.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall10/wall10b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall10/wall10b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall11/wall11.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall11/wall11.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall11/wall11b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall11/wall11b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall12/wall12.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall12/wall12.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall12/wall12b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall12/wall12b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall13/wall13.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall13/wall13.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall13/wall13b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall13/wall13b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall14/wall14.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall14/wall14.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall14/wall14b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall14/wall14b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall15/wall15.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall15/wall15.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall15/wall15b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall15/wall15b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall16/wall16.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall16/wall16.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall16/wall16b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall16/wall16b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall17/wall17.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall17/wall17.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall17/wall17b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall17/wall17b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall18/wall18.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall18/wall18.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall18/wall18b.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ADG_Textures/walls_vol1/wall18/wall18b.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_Building.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_Building.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_FlagGreen.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_FlagGreen.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_Flag_Blue.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_Flag_Blue.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_Flag_Gold.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_Flag_Gold.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_Flag_Red.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_Flag_Red.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_Landscape.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_Landscape.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_LightIllum.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_LightIllum.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_LightMetal.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_LightMetal.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_MountainGlow.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_MountainGlow.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_Rock.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_Rock.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_TreeLeaves.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_TreeLeaves.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_TreeTrunk.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/AllSkyDemoEnv_TreeTrunk.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/Landscape.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/Landscape.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/TreeLeaves.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/TreeLeaves.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/TreeTrunk.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/TreeTrunk.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/rock.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AllSkyFree/_AllSkyFreeDemoEnvironment/Materials/rock.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AngeloMaN87/Prototype Map/Materials/PrototypeMap.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AngeloMaN87/Prototype Map/Materials/PrototypeMap.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AngeloMaN87/Prototype Map/Materials/PrototypeMap_Obstacles.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../AngeloMaN87/Prototype Map/Materials/PrototypeMap_Obstacles.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - FirTree.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - FirTree.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - FirTreeVariation.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - FirTreeVariation.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - Grass.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - Grass.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - Rock.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - Rock.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - Terrain.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - Terrain.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - TreeTrunk.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - TreeTrunk.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - Wood.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../BOXOPHOBIC/Skybox Cubemap Extended/Demo/Materials/LowPoly - Wood.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Color/Blue.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../Color/Blue.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Color/Green.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../Color/Green.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Color/Red.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../Color/Red.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Components/Inventory.cs" beforeDir="false" afterPath="$PROJECT_DIR$/../Components/Inventory.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Components/PlacementAleatoireCanvas.cs" beforeDir="false" afterPath="$PROJECT_DIR$/../Components/PlacementAleatoireCanvas.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Components/initGame.cs" beforeDir="false" afterPath="$PROJECT_DIR$/../Components/initGame.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Fonts/AppleColorEmoji Color.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../Fonts/AppleColorEmoji Color.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/../Scenes/SampleScene.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../StarterAssets/Environment/Art/Materials/Blue_Mat.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../StarterAssets/Environment/Art/Materials/Blue_Mat.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../StarterAssets/Environment/Art/Materials/GreyBlue_Mat.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../StarterAssets/Environment/Art/Materials/GreyBlue_Mat.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../StarterAssets/Environment/Art/Materials/GridBlue_01_Mat.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../StarterAssets/Environment/Art/Materials/GridBlue_01_Mat.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../StarterAssets/Environment/Art/Materials/GridOrange_01_Mat.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../StarterAssets/Environment/Art/Materials/GridOrange_01_Mat.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../StarterAssets/Environment/Art/Materials/GridWhite_01_Mat.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../StarterAssets/Environment/Art/Materials/GridWhite_01_Mat.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../StarterAssets/ThirdPersonController/Character/Materials/M_Armature_Arms.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../StarterAssets/ThirdPersonController/Character/Materials/M_Armature_Arms.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../StarterAssets/ThirdPersonController/Character/Materials/M_Armature_Body.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../StarterAssets/ThirdPersonController/Character/Materials/M_Armature_Body.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../StarterAssets/ThirdPersonController/Character/Materials/M_Armature_Legs.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../StarterAssets/ThirdPersonController/Character/Materials/M_Armature_Legs.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Materials/Crate - Surface Shader Scene.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Materials/Crate - Surface Shader Scene.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Materials/Crate - URP.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Materials/Crate - URP.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Materials/Ground - Logo Scene.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Materials/Ground - Logo Scene.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Materials/Ground - Surface Shader Scene.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Materials/Ground - Surface Shader Scene.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Materials/Ground - URP.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Materials/Ground - URP.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Materials/Small Crate_diffuse.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Materials/Small Crate_diffuse.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Anton SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Anton SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Bangers SDF Logo - URP.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Bangers SDF Logo - URP.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Bangers SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Bangers SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Electronic Highway Sign SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Electronic Highway Sign SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/LiberationSans SDF - Metalic Green.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/LiberationSans SDF - Metalic Green.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Oswald Bold SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Oswald Bold SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Roboto-Bold SDF - URP.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Roboto-Bold SDF - URP.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Roboto-Bold SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Roboto-Bold SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Unity SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Unity SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Vefects/Trails VFX URP/Demo/Resources/Character/Materials/M_Character_Base_01.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../Vefects/Trails VFX URP/Demo/Resources/Character/Materials/M_Character_Base_01.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Vefects/Trails VFX URP/Demo/Resources/Environment/Materials/M_Grid.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../Vefects/Trails VFX URP/Demo/Resources/Environment/Materials/M_Grid.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_01.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_01.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_02.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_02.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_03.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_03.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_04.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_04.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_05.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_05.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_06.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_06.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_07.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_07.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_08.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_08.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_09.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_09.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_10.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_10.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_11.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_11.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_12.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/M_YFFlM_12.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/T_YFFlM_01_d.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Materials/T_YFFlM_01_d.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Preview/M_YFFlM_checker.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeFlooringMaterials/Preview/M_YFFlM_checker.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Burnt.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Burnt.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Clay.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Clay.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Dry01.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Dry01.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Dry02.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Dry02.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Dry03.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Dry03.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_FrozenGrass.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_FrozenGrass.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Grass01.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Grass01.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Grass02.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Grass02.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Grass03.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Grass03.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Grass04.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Grass04.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Grass05.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Grass05.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Grass06.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Grass06.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_GrassLeafs01.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_GrassLeafs01.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_GrassLeafs02.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_GrassLeafs02.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Ground01.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Ground01.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Ground02.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Ground02.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_GroundStones01.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_GroundStones01.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_GroundStones02.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_GroundStones02.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Lava.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Lava.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Mars.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Mars.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_MossStones.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_MossStones.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Salt.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Salt.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SandySoil.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SandySoil.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Snow.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_Snow.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SoilGravel01.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SoilGravel01.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SoilGravel02.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SoilGravel02.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SoilGravel03.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SoilGravel03.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SoilGravel04.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SoilGravel04.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SoilMoss.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SoilMoss.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SoilWeeds.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Materials/M_YFGM_SoilWeeds.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Preview/M_checker.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Preview/M_checker.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Preview/Sc_Preview/Lightmap-0_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Preview/Sc_Preview/Lightmap-0_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Preview/Sc_Preview/Lightmap-0_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../YughuesFreeGroundMaterials/Preview/Sc_Preview/Lightmap-0_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Character@Idle1.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Character@Idle1.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Character@Idle2.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Character@Idle2.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Character@Walk1.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Character@Walk1.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Character@Walk2.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Character@Walk2.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Gargoyle@Idle.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Gargoyle@Idle.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Ghost@Shower.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Ghost@Shower.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Ghost@Walk1.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Ghost@Walk1.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Ghost@Walk2.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Animation/Animations/Ghost@Walk2.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts/EmilysCandy-Regular.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts/EmilysCandy-Regular.ttf.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts/EmilysCandy_License.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts/EmilysCandy_License.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts/IrishGrover-Regular.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts/IrishGrover-Regular.ttf.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts/IrishGrover_License.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts/IrishGrover_License.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts/Underdog-Regular.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts/Underdog-Regular.ttf.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts/Underdog_License.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Fonts/Underdog_License.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Materials/BedRoom/Bed.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Art/Materials/BedRoom/Bed.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Materials/BedRoom/Wardrobe.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Art/Materials/BedRoom/Wardrobe.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Materials/Corridor/Door_Post.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Art/Materials/Corridor/Door_Post.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Art/Materials/Floors/Rugs_BluePurple.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Art/Materials/Floors/Rugs_BluePurple.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Settings/URP_Asset.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Settings/URP_Asset.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Settings/UniversalRenderPipelineGlobalSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Settings/UniversalRenderPipelineGlobalSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-0_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-0_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-0_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-0_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-10_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-10_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-10_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-10_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-11_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-11_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-11_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-11_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-12_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-12_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-12_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-12_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-13_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-13_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-13_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-13_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-14_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-14_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-14_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-14_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-15_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-15_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-15_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-15_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-16_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-16_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-16_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-16_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-17_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-17_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-17_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-17_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-18_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-18_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-18_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-18_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-19_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-19_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-19_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-19_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-1_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-1_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-1_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-1_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-20_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-20_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-20_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-20_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-21_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-21_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-21_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-21_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-22_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-22_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-22_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-22_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-23_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-23_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-23_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-23_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-24_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-24_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-24_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-24_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-25_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-25_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-25_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-25_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-26_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-26_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-26_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-26_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-27_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-27_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-27_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-27_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-2_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-2_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-2_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-2_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-3_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-3_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-3_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-3_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-4_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-4_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-4_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-4_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-5_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-5_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-5_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-5_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-6_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-6_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-6_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-6_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-7_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-7_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-7_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-7_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-8_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-8_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-8_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-8_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-9_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-9_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-9_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Demo/Demo_Scenes/DemoScene Data/Lightmap-9_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Info.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Info/Readme.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../_3DStealthGame/Tutorial_Info/Readme.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ithappy/Creative_Characters_FREE/Materials/Color.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ithappy/Creative_Characters_FREE/Materials/Color.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ithappy/Creative_Characters_FREE/Materials/Emission.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ithappy/Creative_Characters_FREE/Materials/Emission.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ithappy/Creative_Characters_FREE/Materials/Floor_checker.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ithappy/Creative_Characters_FREE/Materials/Floor_checker.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ithappy/Creative_Characters_FREE/Materials/Glass.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../ithappy/Creative_Characters_FREE/Materials/Glass.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/AudioManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/AudioManager.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/DynamicsManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/DynamicsManager.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/EditorSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/EditorSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/GraphicsSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/GraphicsSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/InputManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/InputManager.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/NavMeshAreas.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/NavMeshAreas.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/Physics2DSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/Physics2DSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/PresetManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/PresetManager.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/ProjectSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/QualitySettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/QualitySettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/TagManager.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/UnityConnectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/UnityConnectSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ProjectSettings/VFXManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../../ProjectSettings/VFXManager.asset" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="345tWz9uhptbsW05TcI43macj5c" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/kozany/Projet-Unity-SAB/Assets/3rdPerson+Fly&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="58a8f45e-5622-4b0f-87b8-fbd5dda8ceae" name="Changes" comment="" />
+      <created>1760515295846</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1760515295846</updated>
+      <workItem from="1760515296943" duration="3020000" />
+      <workItem from="1761032830168" duration="953000" />
+      <workItem from="1761045516904" duration="602000" />
+      <workItem from="1761114928323" duration="641000" />
+      <workItem from="1762160655167" duration="597000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
